@@ -21,6 +21,9 @@ I build tools that solve real problems -- from monitoring 300+ WordPress sites t
 - **[WordPress Site Monitor](https://github.com/ad02/wordpress-site-monitor)** -- Full-stack monitoring for 300+ WP Engine sites. Node.js + PostgreSQL + Grafana dashboards + custom WordPress plugin.
 - **[GA4-Bing-Cloudflare Reporter](https://github.com/ad02/ga4-bing-cloudflare-reporter)** -- Unified analytics reporting across GA4, Bing Webmaster, and Cloudflare with anomaly detection.
 
+### Automation
+- **[N8N Automation Workflows](https://github.com/ad02/n8n-automation-workflows)** -- Production-ready N8N workflows: Google Ads audit, AI blog generation, social media publishing, and GoHighLevel CRM management.
+
 ### Applications
 - **[SariSmart POS](https://github.com/ad02/sarismart-pos)** -- Retail point-of-sale system for small businesses. React + TypeScript + Vite + Google Gemini AI integration.
 
@@ -32,6 +35,7 @@ I build tools that solve real problems -- from monitoring 300+ WordPress sites t
 **Backend:** Node.js, Express, WordPress, REST APIs, MCP Protocol  
 **Frontend:** React, Tailwind CSS, Vite  
 **Databases:** PostgreSQL, MySQL/MariaDB  
+**Automation:** N8N, Pipedream, GoHighLevel API  
 **DevOps:** Docker, Grafana, Cloudflare, WP Engine  
 **AI/ML:** OpenAI API, Google Gemini, Claude MCP, LLM integrations  
 **Testing:** pytest, PHPUnit, Jest
