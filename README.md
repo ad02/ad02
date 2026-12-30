@@ -1,49 +1,36 @@
-# Hi, I'm Roland Dalaguit
+# Roland Dalaguit
 
-**Full-Stack Developer | WordPress Specialist | AI Integration Engineer**
+I'm a DevOps and automation engineer and technical SEO lead in Davao City, Philippines. I keep large groups of WordPress websites running, and build the automation and AI tools that do it.
 
-I build tools that solve real problems -- from monitoring 300+ WordPress sites to automating SEO migrations and bridging AI assistants with content management systems.
+## Start here
 
----
+| Project | What it does | Made with |
+|---|---|---|
+| [wp-ops-mcp](https://github.com/ad02/wp-ops-mcp) | Lets AI assistants edit WordPress without breaking the page. It previews every change. 45 tools, 952 tests. | Python, MCP |
+| [fleet-ops-portfolio](https://github.com/ad02/fleet-ops-portfolio) | Monitoring, Cloudflare automation, an analytics store and a media plugin, taken from real work with client details removed. 160 tests. | Python, PHP, DuckDB |
+| [templatorium-studio](https://github.com/ad02/templatorium-studio) | How one person directs a team of AI agents that design, build and inspect website templates. [See the shop](https://templatorium.pages.dev). | Claude Code |
 
-## What I Build
+![Fleet dashboard with invented clinics](https://raw.githubusercontent.com/ad02/fleet-ops-portfolio/main/docs/dashboard.png)
 
-### AI & MCP Integrations
-- **[WordPress MCP Server](https://github.com/ad02/wordpress-mcp-server)** -- Bridge AI assistants (Claude, etc.) to WordPress via Model Context Protocol. Manage posts, pages, media, and users through natural language.
-- **[Email Manager MCP](https://github.com/ad02/email-manager-mcp)** -- MCP server for email operations via IMAP/SMTP. Supports Gmail, Outlook, Yahoo. Docker-ready.
-- **[Bulk Alt Text Automator](https://github.com/ad02/bulk-alt-text-automator)** -- WordPress plugin that generates image alt text using OpenAI GPT-4 Vision with approval workflow.
+## AI apps
 
-### SEO & Migration Tools
-- **[SEO Migration QA Checker](https://github.com/ad02/seo-migration-qa-checker)** -- Validates SEO data integrity during WordPress plugin migrations. Catches broken titles, meta descriptions, canonicals, and redirects.
-- **[SEOpress Migration Converter](https://github.com/ad02/seopress-migration-converter)** -- Enterprise-grade WordPress plugin for migrating SEO data from RankMath/Yoast to SEOpress. REST API, WP-CLI, 85%+ test coverage.
+- [strata-ai-triage](https://github.com/ad02/strata-ai-triage): an inbox where AI sorts each enquiry, explains why, and drafts a reply. Code checks every answer. [Open it](https://strata-ai-triage.vercel.app)
+- [learners](https://github.com/ad02/learners): a course site that teaches beginners prompting, Claude Code and automation, with a box that scores each prompt. [Open it](https://learners-zeta.vercel.app)
+- [n8n-automation-workflows](https://github.com/ad02/n8n-automation-workflows): Google Ads audit, blog writing, social posting and CRM contacts.
+- [bulk-alt-text-automator](https://github.com/ad02/bulk-alt-text-automator): writes missing image descriptions in WordPress and waits for approval.
 
-### Infrastructure & Monitoring
-- **[WordPress Site Monitor](https://github.com/ad02/wordpress-site-monitor)** -- Full-stack monitoring for 300+ WP Engine sites. Node.js + PostgreSQL + Grafana dashboards + custom WordPress plugin.
-- **[GA4-Bing-Cloudflare Reporter](https://github.com/ad02/ga4-bing-cloudflare-reporter)** -- Unified analytics reporting across GA4, Bing Webmaster, and Cloudflare with anomaly detection.
+## SEO tools
 
-### Automation
-- **[N8N Automation Workflows](https://github.com/ad02/n8n-automation-workflows)** -- Production-ready N8N workflows: Google Ads audit, AI blog generation, social media publishing, and GoHighLevel CRM management.
+- [seopress-migration-converter](https://github.com/ad02/seopress-migration-converter): moves SEO data from Rank Math or Yoast to SEOPress, with a dry run, a backup and an undo.
+- [seo-migration-qa-checker](https://github.com/ad02/seo-migration-qa-checker): compares a site before and after an SEO plugin change.
 
-### Applications
-- **[SariSmart POS](https://github.com/ad02/sarismart-pos)** -- Retail point-of-sale system for small businesses. React + TypeScript + Vite + Google Gemini AI integration.
+## Also mine
 
----
+- [system-curriculum](https://github.com/ad02/system-curriculum): a 35-module course on DevOps, security and machine learning in one web page. [Open it](https://system-curriculum.pages.dev)
+- [sarismart-pos](https://github.com/ad02/sarismart-pos): a point-of-sale app for small neighborhood stores in the Philippines.
 
-## Tech Stack
+## How I work with AI
 
-**Languages:** Python, PHP, JavaScript/TypeScript, SQL  
-**Backend:** Node.js, Express, WordPress, REST APIs, MCP Protocol  
-**Frontend:** React, Tailwind CSS, Vite  
-**Databases:** PostgreSQL, MySQL/MariaDB  
-**Automation:** N8N, Pipedream, GoHighLevel API  
-**DevOps:** Docker, Grafana, Cloudflare, WP Engine  
-**AI/ML:** OpenAI API, Google Gemini, Claude MCP, LLM integrations  
-**Testing:** pytest, PHPUnit, Jest
+Plan first. A second agent tries to prove the plan wrong. A person approves. Then the work is done, checked on the real page, and written down so the next job is quicker.
 
----
-
-## GitHub Stats
-
-![Roland's GitHub stats](https://github-readme-stats.vercel.app/api?username=ad02&show_icons=true&theme=dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ad02&layout=compact&theme=dark&hide_border=true)
+**Tools:** Python, TypeScript, PHP, Claude and Claude Code, OpenAI, Gemini, MCP, n8n, Cloudflare, WP Engine, GitHub Actions, Docker, Next.js, DuckDB.
